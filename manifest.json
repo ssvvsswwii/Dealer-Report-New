@@ -1,0 +1,17 @@
+{
+  "name": "Cuckoo Dealer Report",
+  "short_name": "CuckooRpt",
+  "description": "Cuckoo International Brunei — Dealer Monthly Progress Report",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#1a1a1a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' fill='%231a1a1a'/><text x='96' y='130' font-size='100' text-anchor='middle' fill='%23f4b8c4'>C</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
